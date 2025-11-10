@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("./Mojang-Studios-Logo.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    justify-content: center;
+    align-items: end;
+
+}
+
+.loading_wrapper{
+    margin-bottom: 30px;
+    width: 90%;
+    height: 5px;
+    background-color: grey;
+    border-radius: 5px;
+}
+
+
+.loading{
+    width: 0%;
+    height: 100%;
+    background-color: yellow;
+    border-radius: 5px;
+    animation-name: loading;
+    animation-duration: 10s;
+    border: 2px solid gray;
+}
+
+
+@keyframes loading{
+    0%{
+        width: 0%;
+    }
+
+    50%{
+        width: 40%;
+    }
+
+    0%{
+        width: 10%;
+    }
+
+    40%{
+        width: 100%;
+
+
+
+
+   
+    }
+    100%{
+        width: 100%;
+    } 
+} 
